@@ -98,7 +98,7 @@ const renderCollections = () => `
 
 const renderBestsellers = () => {
     const productsHtml = getBestsellers().slice(0, 4).map((p) => {
-        const image = p.image || './images/earrings-jhumka.jpg';
+        const image = p.image || '/AshaCreatesOn/images/earrings-jhumka.jpg';
         // Mock descriptor if none exists in data
         const descriptor = p.description ? p.description.split('.')[0] : 'Handcrafted • Made in India';
         const inWishlist = isWishlisted(p.id);
